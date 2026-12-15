@@ -13,3 +13,9 @@ __unconfig*
 todos.json
 dist-electron
 exports
+
+# Local SQLite databases and backups
+.db/
+*.sqlite
+*.sqlite-*
+*.sqlite.*
